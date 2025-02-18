@@ -53,7 +53,7 @@
  * When I view my listed items:
    * I can click on an "Edit" button to update the details of my item (e.g., price, description, size, etc.).
    * After successfully updating the form:
-    * I would like to be redirected to the item's page, where I can see the updated information.
+     * I would like to be redirected to the item's page, where I can see the updated information.
       * So that I can ensure the changes have been applied successfully.
 
 
