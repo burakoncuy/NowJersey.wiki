@@ -44,8 +44,8 @@
     * I would like to be redirected to a page showing the new item, confirming that the item is listed for sale. 
       * So that I know my item is now available for purchase.
  * When I enter invalid data on the form:
-    *I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries.
-      * So that I can fix my mistakes without needing to refill the entire form.
+   *I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries.
+     * So that I can fix my mistakes without needing to refill the entire form.
 
 
 ### Editing an Item
