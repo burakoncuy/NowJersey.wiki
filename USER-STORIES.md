@@ -187,3 +187,41 @@
  * When I view my order:
   * I can see the current status of the order.
    * So that I can track its progress.
+
+
+## Bonus: Search
+
+### Searching for Items
+* As a user, I want to search for items by name or category.
+ * When I'm on the search page:
+  * I can enter keywords or select a category to search for products.
+  * After submitting the search:
+   * I would like to see a list of items that match my search criteria.
+    * So that I can find the items I'm looking for.
+
+### Filtering Search Results
+* As a user, I want to filter search results by price, size, and condition.
+ * When I perform a search:
+  * I can apply filters to narrow down the results based on my preferences.
+  * After applying the filters:
+   * I would like to see only the items that match my selected filters.
+    * So that I can find the exact product I'm interested in.
+
+
+## Bonus: Exchange
+
+### Sending an Exchange Request
+* As a user, I want to send an exchange request to another user.
+ * When I view an item I want to exchange:
+  * I can click on an "Exchange" button and send a request to the seller.
+  * After sending the request:
+   * I would like to see a confirmation message that my request has been sent.
+    * So that I know the seller has received my request.
+
+### Accepting/Rejecting an Exchange Request
+* As a user, I want to accept or reject exchange requests from other users.
+ * When I receive an exchange request:
+  * I can view the request details and choose to either accept or reject it.
+  * After accepting or rejecting the request:
+   * I would like to see a notification confirming my decision.
+    * So that I can manage exchange requests effectively.
