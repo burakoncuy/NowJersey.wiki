@@ -41,8 +41,8 @@
  * When I'm on the "Create Item" page:
    * I can fill in the item's name, description, price, category, condition, size, and upload an image.
    * After submitting the form with valid data:
-    * I would like to be redirected to a page showing the new item, confirming that the item is listed for sale. 
-      * So that I know my item is now available for purchase.
+     * I would like to be redirected to a page showing the new item, confirming that the item is listed for sale. 
+       * So that I know my item is now available for purchase.
  * When I enter invalid data on the form:
    *I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries.
      * So that I can fix my mistakes without needing to refill the entire form.
@@ -54,7 +54,7 @@
    * I can click on an "Edit" button to update the details of my item (e.g., price, description, size, etc.).
    * After successfully updating the form:
      * I would like to be redirected to the item's page, where I can see the updated information.
-      * So that I can ensure the changes have been applied successfully.
+       * So that I can ensure the changes have been applied successfully.
 
 
 ### Deleting an Item
@@ -78,16 +78,16 @@
  * When I'm viewing an item I purchased:
    * I can click on a "Leave a Review" button to rate the item and write a comment.
    * After submitting a valid review:
-    * I would like to see my review appear under the item.
-      * So that other users can read my feedback on the item.
+     * I would like to see my review appear under the item.
+       * So that other users can read my feedback on the item.
 
 ### Updating/Deleting a Review
 * As a user, I want to update or delete a review I have made.
  * When I view a review I wrote:
    * I can click on an "Edit" or "Delete" button to update or remove my review.
    * After editing or deleting the review:
-    * I would like to see the updated or removed review reflected under the item.
-      * So that I can manage the feedback I leave for others.
+     * I would like to see the updated or removed review reflected under the item.
+       * So that I can manage the feedback I leave for others.
 
 ### Viewing Reviews
 * As a user, I want to view reviews left by other users on an item.
@@ -102,8 +102,8 @@
  * When I'm viewing an item:
    * I can click on a heart icon to mark it as a favorite.
    * After adding an item to my favorites:
-    * I would like to see the heart icon change to indicate the item has been added to my favorites.
-      * So that I know the item has been successfully added to my favorites list.
+     * I would like to see the heart icon change to indicate the item has been added to my favorites.
+       * So that I know the item has been successfully added to my favorites list.
 
 ### Viewing Favorites
 * As a user, I want to view all the items in my favorites list.
@@ -116,8 +116,8 @@
  * When I'm on my "Favorites" page:
    * I can click on a heart icon next to an item to remove it from my favorites.
    * After removing an item from my favorites:
-    * I would like to see the item immediately disappear from my favorites list.
-      * So that I can manage the items I truly want to keep in my favorites.
+     * I would like to see the item immediately disappear from my favorites list.
+       * So that I can manage the items I truly want to keep in my favorites.
 
 
 ## Shopping Cart
@@ -127,16 +127,16 @@
  * When I'm viewing an item:
    * I can click on an "Add to Cart" button to add the item to my cart.
    * After adding an item to the cart:
-    * I would like to see a confirmation (like a change in the cart icon or a notification).
-      * So that I know the product has been successfully added to my shopping cart.
+     * I would like to see a confirmation (like a change in the cart icon or a notification).
+       * So that I know the product has been successfully added to my shopping cart.
 
 ### Updating Quantity in Cart
 * As a user, I want to update the quantity of an item in my cart.
  * When I'm viewing my cart:
    * I can adjust the quantity of any item by entering a new number and clicking "Update."
    * After updating the quantity:
-    * I would like to see the total price of the cart reflect the changes.
-      *So that I can accurately see the new cost of my items.
+     * I would like to see the total price of the cart reflect the changes.
+       *So that I can accurately see the new cost of my items.
 
 ### Viewing Cart Items
 * As a user, I want to view all the items in my cart.
@@ -149,8 +149,8 @@
  * When I'm viewing my cart:
    * I can click on a "Remove" button next to an item to remove it from the cart.
    * After removing an item from my cart:
-    * I would like to see the item immediately disappear from my cart.
-      * So that I can manage the items in my shopping cart before checkout.
+     * I would like to see the item immediately disappear from my cart.
+       * So that I can manage the items in my shopping cart before checkout.
 
 
 ## Order
@@ -172,16 +172,16 @@
  * When I'm ready to checkout:
    * I can review my cart and click "Place Order."
    * After confirming the order details:
-    * I would like to receive an order confirmation and be redirected to my orders page.
-      * So that I know my order has been placed successfully.
+     * I would like to receive an order confirmation and be redirected to my orders page.
+       * So that I know my order has been placed successfully.
 
 ### Canceling an Order
 * As a user, I want to be able to cancel an order before it is completed.
  * When I'm viewing an active order:
    * I can click on a "Cancel Order" button to cancel the order before it ships.
    * After canceling the order:
-    * I would like to see the order status updated to "Cancelled."
-      * So that I can manage my purchases.
+     * I would like to see the order status updated to "Cancelled."
+       * So that I can manage my purchases.
 
 ### Order Status
 * As a user, I want to know the status of my order (e.g., pending, completed, shipped, cancelled).
@@ -197,16 +197,16 @@
  * When I'm on the search page:
    * I can enter keywords or select a category to search for products.
    * After submitting the search:
-    * I would like to see a list of items that match my search criteria.
-      * So that I can find the items I'm looking for.
+     * I would like to see a list of items that match my search criteria.
+       * So that I can find the items I'm looking for.
 
 ### Filtering Search Results
 * As a user, I want to filter search results by price, size, and condition.
  * When I perform a search:
    * I can apply filters to narrow down the results based on my preferences.
    * After applying the filters:
-    * I would like to see only the items that match my selected filters.
-      * So that I can find the exact product I'm interested in.
+     * I would like to see only the items that match my selected filters.
+       * So that I can find the exact product I'm interested in.
 
 
 ## Bonus: Exchange
@@ -216,13 +216,13 @@
  * When I view an item I want to exchange:
    * I can click on an "Exchange" button and send a request to the seller.
    * After sending the request:
-    * I would like to see a confirmation message that my request has been sent.
-      * So that I know the seller has received my request.
+     * I would like to see a confirmation message that my request has been sent.
+       * So that I know the seller has received my request.
 
 ### Accepting/Rejecting an Exchange Request
 * As a user, I want to accept or reject exchange requests from other users.
  * When I receive an exchange request:
    * I can view the request details and choose to either accept or reject it.
    * After accepting or rejecting the request:
-    * I would like to see a notification confirming my decision.
-      * So that I can manage exchange requests effectively.
+     * I would like to see a notification confirming my decision.
+       * So that I can manage exchange requests effectively.
