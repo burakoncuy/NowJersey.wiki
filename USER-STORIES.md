@@ -66,9 +66,9 @@
 
 ### Viewing Items
 * As a user, I want to view a list of all my items and other available items.
- * When I go to the "Items" page:
-  * I can see a list of all items I have created, as well as other items that are for sale.
-   * So that I can manage my items and browse through others' items to buy or get inspiration.
+  * When I go to the "Items" page:
+    * I can see a list of all items I have created, as well as other items that are for sale.
+     * So that I can manage my items and browse through others' items to buy or get inspiration.
 
 
 ## Reviews
