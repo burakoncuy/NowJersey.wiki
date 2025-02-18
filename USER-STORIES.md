@@ -44,7 +44,7 @@
     * I would like to be redirected to a page showing the new item, confirming that the item is listed for sale. 
      * So that I know my item is now available for purchase.
  * When I enter invalid data on the form:
-       *I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
+       *I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries.
         * So that I can fix my mistakes without needing to refill the entire form.
 
 
@@ -53,7 +53,8 @@
  * When I view my listed items:
   * I can click on an "Edit" button to update the details of my item (e.g., price, description, size, etc.).
   * After successfully updating the form:
-   * I would like to be redirected to the item's page, where I can see the updated information.So that I can ensure the changes have been applied successfully.
+   * I would like to be redirected to the item's page, where I can see the updated information.
+    * So that I can ensure the changes have been applied successfully.
 
 
 ### Deleting an Item
