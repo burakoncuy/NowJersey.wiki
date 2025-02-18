@@ -39,7 +39,7 @@
 ### Creating an Item
 * As a user, I want to be able to create a new item to sell.
  * When I'm on the "Create Item" page:
-  * I can fill in the item's name, description, price, category, condition, size, and upload an image.
+   * I can fill in the item's name, description, price, category, condition, size, and upload an image.
    * After submitting the form with valid data:
     * I would like to be redirected to a page showing the new item, confirming that the item is listed for sale. 
      * So that I know my item is now available for purchase.
@@ -51,17 +51,17 @@
 ### Editing an Item
 * As a user, I want to edit the details of my items.
  * When I view my listed items:
-  * I can click on an "Edit" button to update the details of my item (e.g., price, description, size, etc.).
-  * After successfully updating the form:
-   * I would like to be redirected to the item's page, where I can see the updated information.
-    * So that I can ensure the changes have been applied successfully.
+   * I can click on an "Edit" button to update the details of my item (e.g., price, description, size, etc.).
+   * After successfully updating the form:
+    * I would like to be redirected to the item's page, where I can see the updated information.
+     * So that I can ensure the changes have been applied successfully.
 
 
 ### Deleting an Item
 * As a user, I want to delete an item from my listing.
  * When I view an item I have listed:
-  * I can click on a "Delete" button to remove the item from the platform.
-   * So that I can manage my listings and remove items that are no longer for sale.
+   * I can click on a "Delete" button to remove the item from the platform.
+    * So that I can manage my listings and remove items that are no longer for sale.
 
 
 ### Viewing Items
