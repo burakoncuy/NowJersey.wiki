@@ -74,9 +74,9 @@
 ## Reviews
 
 ### Leaving a Review
-* As a user, I want to leave a review for an item I have purchased.
- * When I'm viewing an item I purchased:
-   * I can click on a "Leave a Review" button to rate the item and write a comment.
+* As a user, I want to add a review for an item that does not belong to me.
+ * When I'm viewing an item 
+   * I can click on a "Add a Review" button to rate the item and write a comment.
    * After submitting a valid review:
      * I would like to see my review appear under the item.
        * So that other users can read my feedback on the item.
@@ -100,9 +100,9 @@
 ### Adding to Favorites
 * As a user, I want to add items to my favorites list.
  * When I'm viewing an item:
-   * I can click on a heart icon to mark it as a favorite.
+   * I can click on a add to favorite button to mark it as a favorite.
    * After adding an item to my favorites:
-     * I would like to see the heart icon change to indicate the item has been added to my favorites.
+     * I would like to see the add to favorite button changes as remove from favorite  to indicate the item has been added to my favorites.
        * So that I know the item has been successfully added to my favorites list.
 
 ### Viewing Favorites
@@ -129,14 +129,6 @@
    * After adding an item to the cart:
      * I would like to see a confirmation (like a change in the cart icon or a notification).
        * So that I know the product has been successfully added to my shopping cart.
-
-### Updating Quantity in Cart
-* As a user, I want to update the quantity of an item in my cart.
- * When I'm viewing my cart:
-   * I can adjust the quantity of any item by entering a new number and clicking "Update."
-   * After updating the quantity:
-     * I would like to see the total price of the cart reflect the changes.
-       *So that I can accurately see the new cost of my items.
 
 ### Viewing Cart Items
 * As a user, I want to view all the items in my cart.
@@ -176,7 +168,7 @@
        * So that I know my order has been placed successfully.
 
 ### Canceling an Order
-* As a user, I want to be able to cancel an order before it is completed.
+* As a user, I want to be able to cancel an order before it is shipped.
  * When I'm viewing an active order:
    * I can click on a "Cancel Order" button to cancel the order before it ships.
    * After canceling the order:
@@ -209,20 +201,4 @@
        * So that I can find the exact product I'm interested in.
 
 
-## Bonus: Exchange
 
-### Sending an Exchange Request
-* As a user, I want to send an exchange request to another user.
- * When I view an item I want to exchange:
-   * I can click on an "Exchange" button and send a request to the seller.
-   * After sending the request:
-     * I would like to see a confirmation message that my request has been sent.
-       * So that I know the seller has received my request.
-
-### Accepting/Rejecting an Exchange Request
-* As a user, I want to accept or reject exchange requests from other users.
- * When I receive an exchange request:
-   * I can view the request details and choose to either accept or reject it.
-   * After accepting or rejecting the request:
-     * I would like to see a notification confirming my decision.
-       * So that I can manage exchange requests effectively.
