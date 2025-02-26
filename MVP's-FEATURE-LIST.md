@@ -6,8 +6,9 @@
 
 
 # Reviews
-* As a user, I want to leave a review for any item that does not belong to me
-* As a user, I want to update and delete review that I made 
+* As a user, I want to add a review for any item that does not belong to me
+* As a user, I want to update review that I made 
+* As a user, I want to delete review that I made 
 * As a user, I want to view reviews left by other users on an item
 
 
