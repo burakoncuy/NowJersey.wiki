@@ -1,1 +1,1 @@
-![new diagram](https://github.com/burakoncuy/JerseyDepot/blob/main/react-vite/dist/images/db-schema-JerseyDepot.png)
+![new diagram](https://github.com/burakoncuy/NowJersey/blob/main/react-vite/public/NowJersey.png)
